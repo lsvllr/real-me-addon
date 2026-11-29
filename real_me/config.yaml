@@ -1,9 +1,9 @@
 # Home-Assistant-Add-on für Real/Me (PLAN.md Abschnitt 10, A).
-# Nur hier ändern, nie im Add-on-Repo: der Workflow .github/workflows/image.yml kopiert diesen Ordner
+# Nur hier ändern, nie im Add-on-Repo: der Workflow .github/workflows/image.yml kopiert ha-addon/
 # und setzt die Version bei jedem Build auf das Tag des Images (sha-<7 Zeichen>).
 name: Real/Me
 description: Tägliches Foto für den Freundeskreis (Server für die iOS-App)
-version: "sha-8ecb4c5"
+version: "sha-42ee51f"
 slug: real_me
 url: https://github.com/lsvllr/real-me-addon
 arch:

@@ -1,3 +1,5 @@
+# Wird von der GitHub Action (.github/workflows/image.yml) nach lsvllr/real-me-addon kopiert.
+# Hier ändern, nicht im Add-on-Repo.
 name: Real/Me
 url: https://github.com/lsvllr/real-me-addon
-maintainer: lsvllr
+maintainer: Elias
