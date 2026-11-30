@@ -3,7 +3,7 @@
 # und setzt die Version bei jedem Build auf das Tag des Images (sha-<7 Zeichen>).
 name: Real/Me
 description: Tägliches Foto für den Freundeskreis (Server für die iOS-App)
-version: "sha-243a3b9"
+version: "sha-b47e56a"
 slug: real_me
 url: https://github.com/lsvllr/real-me-addon
 arch:
